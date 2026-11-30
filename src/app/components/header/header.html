@@ -1,0 +1,22 @@
+<header class="site-header">
+  <div class="container nav-pill">
+    <a class="logo" href="#top">Lohitha <span>Dental</span></a>
+
+    <nav class="desktop-nav">
+      @for (link of links; track link.href) {
+        <a [href]="link.href">{{ link.label }}</a>
+      }
+    </nav>
+
+    <a class="btn btn-coral" href="#booking">Book a visit</a>
+    <button class="menu-btn" (click)="toggleMenu()">☰</button>
+  </div>
+
+  @if (menuOpen) {
+    <nav class="mobile-nav">
+      @for (link of links; track link.href) {
+        <a [href]="link.href" (click)="toggleMenu()">{{ link.label }}</a>
+      }
+    </nav>
+  }
+</header>

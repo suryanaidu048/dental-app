@@ -1,0 +1,15 @@
+<section class="section" id="dentists">
+  <div class="container">
+    <p class="eyebrow">Our dentists</p>
+    <h2>Meet the people who'll look after you</h2>
+    <div class="team">
+      @for (d of dentists; track d.name) {
+        <div class="person">
+          <img [src]="d.photo" [alt]="d.name">
+          <h3>{{ d.name }}</h3>
+          <p>{{ d.role }}</p>
+        </div>
+      }
+    </div>
+  </div>
+</section>

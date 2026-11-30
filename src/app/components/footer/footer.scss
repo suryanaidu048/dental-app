@@ -1,0 +1,5 @@
+footer { background: var(--navy); color: white; padding: 64px 0 32px; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 32px; }
+footer h3 span { color: var(--coral); font-style: italic; }
+.copyright { text-align: center; color: rgba(255,255,255,0.6); margin: 48px 0 0; }
+@media (max-width: 768px) { .footer-grid { grid-template-columns: 1fr; } }

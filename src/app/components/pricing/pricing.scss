@@ -1,0 +1,10 @@
+.pricing-section { padding: 80px 0; background: var(--navy); color: white; }
+.pricing-section h2 { font-size: 48px; font-weight: 500; margin: 12px 0 32px; max-width: 600px; }
+.plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.plan { background: white; color: var(--navy); border-radius: 24px; padding: 32px; position: relative; }
+.plan.popular { outline: 3px solid var(--coral); }
+.popular-tag { position: absolute; top: -12px; left: 24px; background: var(--coral); color: white; border-radius: 999px; padding: 6px 12px; font-size: 12px; }
+.plan-price { font-size: 40px; font-weight: 600; margin: 8px 0 20px; }
+.plan-price span { font-size: 16px; color: var(--ink-soft); }
+.plan ul { list-style: none; padding: 0; margin: 0 0 24px; display: flex; flex-direction: column; gap: 10px; }
+@media (max-width: 768px) { .plans { grid-template-columns: 1fr; } }

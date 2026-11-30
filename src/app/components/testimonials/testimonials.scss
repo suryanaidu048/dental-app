@@ -1,0 +1,7 @@
+.section { padding: 80px 0; background: white; }
+h2 { font-size: 48px; font-weight: 500; margin: 12px 0 32px; }
+.stories { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+figure { background: var(--ice); border-radius: 24px; padding: 32px; margin: 0; }
+.stars { color: var(--coral); margin: 0 0 12px; }
+blockquote { font-size: 20px; line-height: 1.4; margin: 0 0 16px; }
+@media (max-width: 768px) { .stories { grid-template-columns: 1fr; } }

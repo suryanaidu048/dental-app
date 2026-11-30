@@ -1,0 +1,28 @@
+<section class="section" id="treatments">
+  <div class="container">
+    <p class="eyebrow">Treatments</p>
+    <h2>What we can help with</h2>
+
+    <div class="cards">
+      @for (t of treatments; track t.name) {
+        <button class="card" [class.active]="t === selected" (click)="select(t)">
+          <h3>{{ t.name }}</h3>
+          <p class="price">from ₹{{ t.price }}</p>
+          <p>{{ t.duration }}</p>
+        </button>
+      }
+    </div>
+
+    <div class="detail">
+      <div>
+        <h3>{{ selected.name }}</h3>
+        <p>{{ selected.description }}</p>
+        <p class="muted">{{ selected.duration }} · Free consultation</p>
+      </div>
+      <div class="detail-price">
+        <span>from ₹{{ selected.price }}</span>
+        <a class="btn btn-coral" href="#booking">Book this</a>
+      </div>
+    </div>
+  </div>
+</section>

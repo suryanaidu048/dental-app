@@ -1,0 +1,73 @@
+.hero { padding: 64px 0 80px; }
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 48px;
+  align-items: center;
+}
+
+h1 {
+  font-size: 72px;
+  line-height: 1.02;
+  font-weight: 500;
+  margin: 16px 0 20px;
+}
+h1 em { color: var(--coral); font-style: italic; }
+
+.lead { font-size: 20px; line-height: 1.5; color: var(--ink-soft); }
+.hero-actions { display: flex; align-items: center; gap: 24px; margin: 32px 0 20px; }
+.link { text-decoration: underline; }
+.trust { font-size: 15px; }
+
+.hero-visual { position: relative; }
+.hero-visual img {
+  width: 100%;
+  height: 560px;
+  object-fit: cover;
+  border-radius: 999px 999px 24px 24px; /* the arch shape from Figma */
+  display: block;
+}
+
+.badge {
+  position: absolute;
+  left: -16px;
+  bottom: 32px;
+  background: var(--coral);
+  color: white;
+  border-radius: 999px;
+  padding: 14px 20px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.1;
+}
+.badge span { font-size: 13px; font-weight: 400; }
+
+@media (max-width: 768px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  h1 { font-size: 48px; }
+  .hero-visual img { height: 380px; }
+}
+.announce {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  border-radius: 999px;
+  padding: 8px 20px 8px 8px;
+  font-size: 16px;
+  color: var(--navy);
+  box-shadow: 0 4px 20px rgba(15, 30, 60, 0.08);
+  margin-bottom: 20px;
+}
+
+.announce-badge {
+  background: var(--navy);
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  border-radius: 999px;
+  padding: 8px 14px;
+  white-space: nowrap;
+}

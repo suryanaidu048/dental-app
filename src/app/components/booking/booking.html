@@ -1,0 +1,45 @@
+<section class="booking-section" id="booking">
+  <div class="container booking-grid">
+    <div>
+      <p class="eyebrow">Book a visit</p>
+      <h2>Same-week appointments, now open</h2>
+      <p>Fill this in and we'll call you within one working hour to confirm your time. No payment now.</p>
+    </div>
+
+    @if (!submitted) {
+      <form class="booking-form" (ngSubmit)="submit()">
+        <label>Your name
+          <input type="text" [(ngModel)]="form.name" name="name" required placeholder="e.g. Lohitha">
+        </label>
+        <label>Phone
+          <input type="tel" [(ngModel)]="form.phone" name="phone" required placeholder="e.g. 98765 43210">
+        </label>
+        <label>Treatment
+          <select [(ngModel)]="form.treatment" name="treatment">
+            @for (t of treatments; track t.name) {
+              <option [value]="t.name">{{ t.name }} — from ₹{{ t.price }}</option>
+            }
+          </select>
+        </label>
+        <div class="row">
+          <label>Date
+            <input type="date" [(ngModel)]="form.date" name="date" required>
+          </label>
+          <label>Time
+            <select [(ngModel)]="form.time" name="time">
+              <option>09:00</option><option>10:00</option><option>11:00</option>
+              <option>14:00</option><option>15:00</option><option>16:00</option>
+            </select>
+          </label>
+        </div>
+        <button class="btn btn-coral" type="submit">Request booking</button>
+      </form>
+    } @else {
+      <div class="success">
+        <h3>Thank you, {{ form.name }} ✓</h3>
+        <p>Your request for <strong>{{ form.treatment }}</strong> on <strong>{{ form.date }}</strong> at <strong>{{ form.time }}</strong> is in. We'll call {{ form.phone }} to confirm.</p>
+        <p class="muted">In Phase 3, this will also save to Supabase.</p>
+      </div>
+    }
+  </div>
+</section>

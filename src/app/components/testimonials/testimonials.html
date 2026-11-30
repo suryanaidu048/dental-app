@@ -1,0 +1,15 @@
+<section class="section" id="stories">
+  <div class="container">
+    <p class="eyebrow">Patient stories</p>
+    <h2>What patients say after their visit</h2>
+    <div class="stories">
+      @for (s of stories; track s.name) {
+        <figure>
+          <p class="stars">★★★★★</p>
+          <blockquote>“{{ s.quote }}”</blockquote>
+          <figcaption><strong>{{ s.name }}</strong> · {{ s.treatment }}</figcaption>
+        </figure>
+      }
+    </div>
+  </div>
+</section>

@@ -1,0 +1,9 @@
+.booking-section { padding: 80px 0; background: var(--ice); }
+.booking-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+h2 { font-size: 48px; font-weight: 500; margin: 12px 0 16px; }
+.booking-form, .success { background: white; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 16px; }
+label { display: flex; flex-direction: column; gap: 8px; font-weight: 600; }
+input, select { padding: 12px 14px; border: 1px solid #CBD5E1; border-radius: 12px; font-size: 16px; font-family: inherit; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.muted { color: var(--ink-soft); }
+@media (max-width: 768px) { .booking-grid { grid-template-columns: 1fr; } }
