@@ -37,7 +37,7 @@ export class Loading implements AfterViewInit, OnDestroy {
     if (!this.isBrowser) return;
 
     try {
-      const res = await fetch('/animations/dentist-checking-teeth.json');
+      const res = await fetch('/animations/dentist-checking-teeth.json', { signal: AbortSignal.timeout(2000) });
       const animationData = await res.json();
       this.animation = lottie.loadAnimation({
         container: this.container.nativeElement,

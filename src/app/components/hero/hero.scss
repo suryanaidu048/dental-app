@@ -86,3 +86,11 @@ h1 em { color: var(--coral); font-style: italic; }
 .hero-visual:hover img {
   transform: scale(1.03);
 }
+
+/* ---- Trust avatars + hero chips ---- */
+.trust { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 15px; }
+.avatars { display: inline-flex; }
+.avatars img { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; border: 2px solid white; margin-left: -10px; }
+.avatars img:first-child { margin-left: 0; }
+.hero-chips { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 20px; }
+.chip { background: white; border: 1px solid rgba(15, 30, 60, 0.12); border-radius: 999px; padding: 8px 14px; font-size: 14px; font-weight: 600; }

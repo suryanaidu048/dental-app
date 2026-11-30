@@ -1,0 +1,6 @@
+.section { padding: 80px 0; background: white; }
+h2 { font-size: 48px; font-weight: 500; margin: 12px 0 16px; }
+.lead { font-size: 20px; line-height: 1.5; color: var(--ink-soft); margin: 0 0 32px; max-width: 640px; }
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.gallery img { width: 100%; height: 320px; object-fit: cover; border-radius: 24px; display: block; }
+@media (max-width: 768px) { .gallery { grid-template-columns: 1fr; } h2 { font-size: 36px; } }

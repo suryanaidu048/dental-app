@@ -1,0 +1,4 @@
+.not-found { background: var(--ice); padding: 96px 0 120px; text-align: center; }
+.not-found h1 { font-size: clamp(96px, 20vw, 180px); line-height: 1; font-weight: 600; color: var(--navy); margin: 16px 0 8px; }
+.not-found h2 { font-size: 32px; font-weight: 500; margin: 0 0 16px; }
+.not-found p { color: var(--ink-soft); font-size: 18px; max-width: 480px; margin: 0 auto 32px; line-height: 1.5; }

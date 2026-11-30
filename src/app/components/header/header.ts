@@ -12,7 +12,7 @@ export class Header {
   links=[
     {label:'Treatments',href:'#treatments'},
     {label:'Prices',href:'#pricing'},
-    {label:'Our Dentists',href:'#dentists'},
+    {label:'Your dentist',href:'#dentists'},
     {label:'Nervous patients',href:'#nervous'},
   ];
   menuOpen=false;

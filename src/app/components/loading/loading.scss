@@ -82,3 +82,8 @@
     transform: scale(1.15);
   }
 }
+
+/* Safety net: even if Angular timers never fire (SSR/hydration failure,
+   lottie error), the overlay must disappear visually after ~2.95s. */
+.loading-overlay { animation: loader-safety-hide 0.35s ease 2.6s forwards; }
+@keyframes loader-safety-hide { to { opacity: 0; visibility: hidden; pointer-events: none; } }
