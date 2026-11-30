@@ -10,5 +10,5 @@ import { RevealDirective } from '../../directives/reveal.directive';
   styleUrl: './dentists.scss',
 })
 export class Dentists {
-  dentists = DENTISTS;
+  dentist = DENTISTS[0];
 }

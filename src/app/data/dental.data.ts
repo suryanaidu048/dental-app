@@ -33,9 +33,7 @@ export interface Dentist {
 }
 
 export const DENTISTS: Dentist[] = [
-  { name: 'Dr Ananya Sharma', role: 'Principal Dentist', photo: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=800&auto=format&fit=crop' },
-  { name: 'Dr Rohan Mehta', role: 'Orthodontist · Aligners', photo: 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?q=80&w=800&auto=format&fit=crop' },
-  { name: 'Dr Priya Nair', role: 'Hygienist & Therapist', photo: 'https://images.unsplash.com/photo-1594824476967-48c8b964273f?q=80&w=800&auto=format&fit=crop' },
+  { name: 'Dr Lohitha Balla', role: 'Principal Dentist, Lohitha Dental', photo: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=800&auto=format&fit=crop' },
 ];
 
 export interface Testimonial {
