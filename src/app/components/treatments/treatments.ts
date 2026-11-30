@@ -1,10 +1,11 @@
 import { Component } from '@angular/core';
 import { TREATMENTS, Treatment } from '../../data/dental.data';
+import { RevealDirective } from '../../directives/reveal.directive';
 
 @Component({
   selector: 'app-treatments',
   standalone: true,
-  imports: [],
+  imports: [RevealDirective],
   templateUrl: './treatments.html',
   styleUrl: './treatments.scss',
 })

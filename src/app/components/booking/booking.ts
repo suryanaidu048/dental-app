@@ -1,11 +1,12 @@
 import { Component } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { TREATMENTS } from '../../data/dental.data';
+import { RevealDirective } from '../../directives/reveal.directive';
 
 @Component({
   selector: 'app-booking',
   standalone: true,
-  imports: [FormsModule],
+  imports: [FormsModule, RevealDirective],
   templateUrl: './booking.html',
   styleUrl: './booking.scss',
 })

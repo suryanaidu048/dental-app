@@ -41,6 +41,7 @@ h1 em { color: var(--coral); font-style: italic; }
   font-weight: 600;
   line-height: 1.1;
 }
+
 .badge span { font-size: 13px; font-weight: 400; }
 
 @media (max-width: 768px) {
@@ -48,6 +49,7 @@ h1 em { color: var(--coral); font-style: italic; }
   h1 { font-size: 48px; }
   .hero-visual img { height: 380px; }
 }
+
 .announce {
   display: inline-flex;
   align-items: center;
@@ -70,4 +72,17 @@ h1 em { color: var(--coral); font-style: italic; }
   border-radius: 999px;
   padding: 8px 14px;
   white-space: nowrap;
+}
+
+/* ---- Animations (Phase 2.5) ---- */
+.badge {
+  animation: float 3s ease-in-out infinite;
+}
+
+.hero-visual img {
+  transition: transform 0.6s ease;
+}
+
+.hero-visual:hover img {
+  transform: scale(1.03);
 }
