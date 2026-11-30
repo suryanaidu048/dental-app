@@ -33,7 +33,7 @@ export interface Dentist {
 }
 
 export const DENTISTS: Dentist[] = [
-  { name: 'Dr Lohitha Balla', role: 'Principal Dentist, Lohitha Dental', photo: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=800&auto=format&fit=crop' },
+  { name: 'Dr Lohitha Balla', role: 'Principal Dentist, Lohitha Dental', photo: '/placeholder.svg' },
 ];
 
 export interface Testimonial {

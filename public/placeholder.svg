@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#B8D5E6"/>
+  <rect x="24" y="24" width="1152" height="752" fill="none" stroke="#0F1E3C" stroke-opacity="0.25" stroke-width="4" rx="32"/>
+  <circle cx="600" cy="330" r="190" fill="#FFFFFF" fill-opacity="0.55"/>
+  <path d="M600 210c-35-42-105-42-125 8-14 38 4 78 13 112 9 34 22 78 40 78 22 0 18-44 31-62 9-13 26-13 35 0 13 18 9 62 31 62 18 0 31-44 40-78 9-34 27-74 13-112-20-50-90-50-125-8z" fill="#FFFFFF" stroke="#0F1E3C" stroke-width="6" stroke-linejoin="round"/>
+  <text x="600" y="560" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="600" fill="#0F1E3C">Lohitha Dental</text>
+  <text x="600" y="625" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#E8544A">Photo coming soon</text>
+</svg>
