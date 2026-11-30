@@ -2,12 +2,12 @@
   "name": "dental-app",
   "version": "0.0.0",
   "scripts": {
-    "ng": "ng",
-    "start": "ng serve",
     "build": "ng build",
-    "watch": "ng build --watch --configuration development",
+    "ng": "ng",
+    "serve:ssr:dental-app": "node dist/dental-app/server/server.mjs",
+    "start": "ng serve",
     "test": "ng test",
-    "serve:ssr:dental-app": "node dist/dental-app/server/server.mjs"
+    "watch": "ng build --watch --configuration development"
   },
   "private": true,
   "packageManager": "npm@10.9.9",
@@ -21,6 +21,7 @@
     "@angular/router": "^22.3.0",
     "@angular/ssr": "^22.3.0",
     "express": "^5.1.0",
+    "lottie-web": "^5.13.0",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0"
   },
